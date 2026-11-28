@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-28T13:05:10.557059+00:00",
- "signature": "e56840cc73d9a71d901c76117e959d3ac22d9d8b",
- "count": 519,
+ "generated_at": "2026-11-28T20:57:49.473964+00:00",
+ "signature": "7723afe55bb4a0135cba7eef0d09e5f0fcf109bd",
+ "count": 518,
  "jobs": [
   {
    "key": "greenhouse:zocdoc:8060755",
@@ -1542,6 +1542,29 @@
    ]
   },
   {
+   "key": "e5f58bd7b16f29cb",
+   "title": "Senior Data Engineer",
+   "company": "Lemon.io",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
+   "location": "Remote",
+   "source": "remoteok",
+   "posted_at": "2026-11-27T13:32:52+00:00",
+   "first_seen_at": "2026-11-28T20:57:49.473964+00:00",
+   "score": 58,
+   "category": "Other",
+   "remote": "Remote",
+   "shift": "",
+   "healthcare": false,
+   "salary": "$50,000 - $140,000",
+   "why": [
+    "Skills (6): azure, ci/cd, troubleshooting, automation, monitoring, observability",
+    "Healthcare signals: phi",
+    "Remote",
+    "Senior level",
+    "Salary $50,000 - $140,000"
+   ]
+  },
+  {
    "key": "greenhouse:talkspace:4663393004",
    "title": "General Application for Clinical and Corporate",
    "company": "Talkspace",
@@ -1694,28 +1717,6 @@
    "why": [
     "Title match: site reliability",
     "Skills (13): azure, terraform, kubernetes, docker, ci/cd, iac",
-    "Onsite outside SoCal",
-    "Senior level"
-   ]
-  },
-  {
-   "key": "9d7db1ffa871cf76",
-   "title": "Senior SRE / Infrastructure Engineer (m/f/d)",
-   "company": "SimScale GmbH",
-   "url": "https://www.arbeitnow.com/jobs/companies/simscale-gmbh/senior-sre-infrastructure-engineer-munich-295676",
-   "location": "Munich",
-   "source": "arbeitnow",
-   "posted_at": "2026-11-27T14:30:54+00:00",
-   "first_seen_at": "2026-11-27T22:00:08.694247+00:00",
-   "score": 55,
-   "category": "Cloud",
-   "remote": "Onsite",
-   "shift": "",
-   "healthcare": false,
-   "salary": "",
-   "why": [
-    "Title match: sre",
-    "Skills (10): terraform, linux, kubernetes, ci/cd, nist, soc 2",
     "Onsite outside SoCal",
     "Senior level"
    ]
@@ -2160,50 +2161,6 @@
    ]
   },
   {
-   "key": "15c252d819d9277a",
-   "title": "Cloud Security Engineer (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/cloud-security-engineer-gilching-14119",
-   "location": "Gilching, Bayern, Germany",
-   "source": "arbeitnow",
-   "posted_at": "2026-11-27T15:31:28+00:00",
-   "first_seen_at": "2026-11-27T22:00:08.694247+00:00",
-   "score": 51,
-   "category": "Cybersecurity",
-   "remote": "Onsite",
-   "shift": "",
-   "healthcare": false,
-   "salary": "",
-   "why": [
-    "Title match: cloud security engineer",
-    "Skills (17): azure, entra, terraform, powershell, m365, microsoft 365",
-    "Healthcare signals: phi",
-    "Onsite outside SoCal"
-   ]
-  },
-  {
-   "key": "4fb0013439ea279f",
-   "title": "Cloud Security Engineer (m/f/d)",
-   "company": "Quantum-Systems GmbH",
-   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/cloud-security-engineer-gilching-398646",
-   "location": "Gilching",
-   "source": "arbeitnow",
-   "posted_at": "2026-11-27T14:20:11+00:00",
-   "first_seen_at": "2026-11-27T22:00:08.694247+00:00",
-   "score": 51,
-   "category": "Cybersecurity",
-   "remote": "Onsite",
-   "shift": "",
-   "healthcare": false,
-   "salary": "",
-   "why": [
-    "Title match: cloud security engineer",
-    "Skills (17): azure, entra, terraform, powershell, m365, microsoft 365",
-    "Healthcare signals: phi",
-    "Onsite outside SoCal"
-   ]
-  },
-  {
    "key": "greenhouse:datadog:8003181",
    "title": "Forward Deployed Engineering Manager - Datadog for Startups",
    "company": "Datadog",
@@ -2600,11 +2557,11 @@
    ]
   },
   {
-   "key": "greenhouse:datadog:7465857",
+   "key": "greenhouse:datadog:7405822",
    "title": "Enterprise Sales Executive",
    "company": "Datadog",
-   "url": "https://careers.datadoghq.com/detail/7465857/?gh_jid=7465857",
-   "location": "North Carolina, USA, Remote; Tennessee, USA, Remote",
+   "url": "https://careers.datadoghq.com/detail/7405822/?gh_jid=7405822",
+   "location": "Georgia, USA, Remote",
    "source": "greenhouse",
    "posted_at": "2026-11-05T17:12:56+00:00",
    "first_seen_at": "2026-08-19T04:12:53.757863+00:00",
@@ -2644,11 +2601,11 @@
    ]
   },
   {
-   "key": "greenhouse:datadog:7405822",
+   "key": "greenhouse:datadog:7465857",
    "title": "Enterprise Sales Executive",
    "company": "Datadog",
-   "url": "https://careers.datadoghq.com/detail/7405822/?gh_jid=7405822",
-   "location": "Georgia, USA, Remote",
+   "url": "https://careers.datadoghq.com/detail/7465857/?gh_jid=7465857",
+   "location": "North Carolina, USA, Remote; Tennessee, USA, Remote",
    "source": "greenhouse",
    "posted_at": "2026-11-05T17:12:56+00:00",
    "first_seen_at": "2026-08-19T04:12:53.757863+00:00",
@@ -3724,6 +3681,50 @@
    ]
   },
   {
+   "key": "8f311e7b80c76c3d",
+   "title": "Senior/Staff Platform Engineer (m/f/x)",
+   "company": "Cortea AI",
+   "url": "https://www.arbeitnow.com/jobs/companies/cortea-ai/senior-staff-platform-engineer-berlin-329053",
+   "location": "Berlin",
+   "source": "arbeitnow",
+   "posted_at": "2026-11-28T15:40:11+00:00",
+   "first_seen_at": "2026-11-28T20:57:49.473964+00:00",
+   "score": 43,
+   "category": "Cloud",
+   "remote": "Onsite",
+   "shift": "",
+   "healthcare": false,
+   "salary": "",
+   "why": [
+    "Title match: platform engineer",
+    "Skills (7): azure, entra, kubernetes, soc 2, automation, observability",
+    "Onsite outside SoCal",
+    "Senior level"
+   ]
+  },
+  {
+   "key": "81d338c214f912e9",
+   "title": "Senior Backend & Platform Engineer (all genders)",
+   "company": "Lio",
+   "url": "https://www.arbeitnow.com/jobs/companies/lio/senior-backend-platform-engineer-all-genders-munich-403868",
+   "location": "Munich Office",
+   "source": "arbeitnow",
+   "posted_at": "2026-11-28T15:40:11+00:00",
+   "first_seen_at": "2026-11-28T20:57:49.473964+00:00",
+   "score": 43,
+   "category": "Cloud",
+   "remote": "Onsite",
+   "shift": "",
+   "healthcare": false,
+   "salary": "",
+   "why": [
+    "Title match: platform engineer",
+    "Skills (7): azure, terraform, networking, troubleshooting, observability, aws",
+    "Onsite outside SoCal",
+    "Senior level"
+   ]
+  },
+  {
    "key": "greenhouse:datadog:8139662",
    "title": "Developer Advocate - Service Management",
    "company": "Datadog",
@@ -3851,57 +3852,11 @@
    ]
   },
   {
-   "key": "greenhouse:databricks:8494142002",
+   "key": "greenhouse:databricks:8494146002",
    "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
    "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494142002",
-   "location": "Boston, Massachusetts",
-   "source": "greenhouse",
-   "posted_at": "2026-11-19T21:47:39+00:00",
-   "first_seen_at": "2026-08-21T17:47:42.253585+00:00",
-   "score": 42,
-   "category": "Healthcare IT",
-   "remote": "Onsite",
-   "shift": "",
-   "healthcare": true,
-   "salary": "",
-   "why": [
-    "Healthcare title: healthcare",
-    "Skills (5): azure, entra, ci/cd, aws, gcp",
-    "Healthcare signals: healthcare, life sciences",
-    "Onsite outside SoCal",
-    "Senior level"
-   ]
-  },
-  {
-   "key": "greenhouse:databricks:8371312002",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
-   "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8371312002",
-   "location": "New York City, New York",
-   "source": "greenhouse",
-   "posted_at": "2026-11-19T21:47:39+00:00",
-   "first_seen_at": "2026-08-21T17:47:42.253585+00:00",
-   "score": 42,
-   "category": "Healthcare IT",
-   "remote": "Onsite",
-   "shift": "",
-   "healthcare": true,
-   "salary": "",
-   "why": [
-    "Healthcare title: healthcare",
-    "Skills (5): azure, entra, ci/cd, aws, gcp",
-    "Healthcare signals: healthcare, life sciences",
-    "Onsite outside SoCal",
-    "Senior level"
-   ]
-  },
-  {
-   "key": "greenhouse:databricks:8494143002",
-   "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
-   "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494143002",
-   "location": "Chicago, Illinois",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494146002",
+   "location": "Atlanta, Georgia",
    "source": "greenhouse",
    "posted_at": "2026-11-19T21:47:39+00:00",
    "first_seen_at": "2026-08-21T17:47:42.253585+00:00",
@@ -3943,11 +3898,11 @@
    ]
   },
   {
-   "key": "greenhouse:databricks:8494146002",
+   "key": "greenhouse:databricks:8371312002",
    "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
    "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494146002",
-   "location": "Atlanta, Georgia",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8371312002",
+   "location": "New York City, New York",
    "source": "greenhouse",
    "posted_at": "2026-11-19T21:47:39+00:00",
    "first_seen_at": "2026-08-21T17:47:42.253585+00:00",
@@ -3971,6 +3926,52 @@
    "company": "Databricks",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494145002",
    "location": "Austin, Texas",
+   "source": "greenhouse",
+   "posted_at": "2026-11-19T21:47:39+00:00",
+   "first_seen_at": "2026-08-21T17:47:42.253585+00:00",
+   "score": 42,
+   "category": "Healthcare IT",
+   "remote": "Onsite",
+   "shift": "",
+   "healthcare": true,
+   "salary": "",
+   "why": [
+    "Healthcare title: healthcare",
+    "Skills (5): azure, entra, ci/cd, aws, gcp",
+    "Healthcare signals: healthcare, life sciences",
+    "Onsite outside SoCal",
+    "Senior level"
+   ]
+  },
+  {
+   "key": "greenhouse:databricks:8494143002",
+   "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
+   "company": "Databricks",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494143002",
+   "location": "Chicago, Illinois",
+   "source": "greenhouse",
+   "posted_at": "2026-11-19T21:47:39+00:00",
+   "first_seen_at": "2026-08-21T17:47:42.253585+00:00",
+   "score": 42,
+   "category": "Healthcare IT",
+   "remote": "Onsite",
+   "shift": "",
+   "healthcare": true,
+   "salary": "",
+   "why": [
+    "Healthcare title: healthcare",
+    "Skills (5): azure, entra, ci/cd, aws, gcp",
+    "Healthcare signals: healthcare, life sciences",
+    "Onsite outside SoCal",
+    "Senior level"
+   ]
+  },
+  {
+   "key": "greenhouse:databricks:8494142002",
+   "title": "Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences",
+   "company": "Databricks",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8494142002",
+   "location": "Boston, Massachusetts",
    "source": "greenhouse",
    "posted_at": "2026-11-19T21:47:39+00:00",
    "first_seen_at": "2026-08-21T17:47:42.253585+00:00",
@@ -4290,6 +4291,28 @@
    ]
   },
   {
+   "key": "7ff37faf0d02f6b2",
+   "title": "Lead Data Engineer (Active SC clearance)",
+   "company": "Akersystems",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-data-engineer-active-sc-clearance-133815",
+   "location": "Remote/Home Based",
+   "source": "arbeitnow",
+   "posted_at": "2026-11-28T18:55:18+00:00",
+   "first_seen_at": "2026-11-28T20:57:49.473964+00:00",
+   "score": 42,
+   "category": "Other",
+   "remote": "Remote",
+   "shift": "sunday",
+   "healthcare": false,
+   "salary": "",
+   "why": [
+    "Skills (2): troubleshooting, aws",
+    "Shift match: sunday",
+    "Remote",
+    "Senior level"
+   ]
+  },
+  {
    "key": "ashby:openai:5df9e349-f8e1-4cfd-ba20-ec9e4115d564",
    "title": "Engineering Manager, Client Platform Engineering",
    "company": "OpenAI",
@@ -4459,6 +4482,27 @@
    "why": [
     "Title match: platform engineer",
     "Skills (9): azure, entra, terraform, kubernetes, docker, ci/cd",
+    "Onsite outside SoCal"
+   ]
+  },
+  {
+   "key": "08dc623aac44a8b6",
+   "title": "Infrastructure Engineering Manager",
+   "company": "Legal Counsel - 12 month FTC at Rightmove Greenhouse",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/legal-counsel-12-month-ftc-at-rightmove-greenhouse/infrastructure-engineering-manager-milton-keynes-279256",
+   "location": "Milton Keynes",
+   "source": "arbeitnow",
+   "posted_at": "2026-11-28T15:55:22+00:00",
+   "first_seen_at": "2026-11-28T20:57:49.473964+00:00",
+   "score": 41,
+   "category": "Cloud",
+   "remote": "Onsite",
+   "shift": "",
+   "healthcare": false,
+   "salary": "",
+   "why": [
+    "Title match: infrastructure engineer",
+    "Skills (9): azure, entra, terraform, powershell, networking, incident response",
     "Onsite outside SoCal"
    ]
   },
@@ -4703,6 +4747,27 @@
    ]
   },
   {
+   "key": "9d2b5f43672afdc9",
+   "title": "Solutions Engineer: ERP Integrations Expert (d/f/m)",
+   "company": "Luminovo GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/remote-solutions-engineer-erp-integrations-expert-149931",
+   "location": "\ud83c\uddea\ud83c\uddfa Europe (remote)",
+   "source": "arbeitnow",
+   "posted_at": "2026-11-28T18:40:19+00:00",
+   "first_seen_at": "2026-11-28T20:57:49.473964+00:00",
+   "score": 40,
+   "category": "Cloud",
+   "remote": "Remote",
+   "shift": "",
+   "healthcare": false,
+   "salary": "",
+   "why": [
+    "Title match: solutions engineer",
+    "Skills (1): iac",
+    "Remote"
+   ]
+  },
+  {
    "key": "greenhouse:databricks:7845325002",
    "title": "Senior ML & AI Technical Solutions Engineer ",
    "company": "Databricks",
@@ -4837,11 +4902,11 @@
    ]
   },
   {
-   "key": "greenhouse:databricks:8892971002",
+   "key": "greenhouse:databricks:8892968002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
    "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
-   "location": "Remote - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
+   "location": "Remote - Sweden",
    "source": "greenhouse",
    "posted_at": "2026-11-19T21:47:39+00:00",
    "first_seen_at": "2026-10-15T19:11:49.739407+00:00",
@@ -4885,11 +4950,11 @@
    ]
   },
   {
-   "key": "greenhouse:databricks:8892968002",
+   "key": "greenhouse:databricks:8892970002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
    "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
-   "location": "Remote - Sweden",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
+   "location": "Remote - France",
    "source": "greenhouse",
    "posted_at": "2026-11-19T21:47:39+00:00",
    "first_seen_at": "2026-10-15T19:11:49.739407+00:00",
@@ -4909,11 +4974,11 @@
    ]
   },
   {
-   "key": "greenhouse:databricks:8892970002",
+   "key": "greenhouse:databricks:8892971002",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
    "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
-   "location": "Remote - France",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+   "location": "Remote - Germany",
    "source": "greenhouse",
    "posted_at": "2026-11-19T21:47:39+00:00",
    "first_seen_at": "2026-10-15T19:11:49.739407+00:00",
@@ -6451,6 +6516,28 @@
    ]
   },
   {
+   "key": "9ea2d6bdee081643",
+   "title": "Senior Platform Engineer",
+   "company": "SwissPeak Partners GmbH",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/senior-platform-engineer-basel-281257",
+   "location": "Basel, Basel-Stadt, Switzerland",
+   "source": "arbeitnow",
+   "posted_at": "2026-11-28T15:31:39+00:00",
+   "first_seen_at": "2026-11-28T20:57:49.473964+00:00",
+   "score": 35,
+   "category": "Cloud",
+   "remote": "Onsite",
+   "shift": "",
+   "healthcare": false,
+   "salary": "",
+   "why": [
+    "Title match: platform engineer",
+    "Skills (5): entra, terraform, linux, kubernetes, automation",
+    "Onsite outside SoCal",
+    "Senior level"
+   ]
+  },
+  {
    "key": "greenhouse:datadog:8054420",
    "title": "Head of Competitive Intelligence",
    "company": "Datadog",
@@ -7244,27 +7331,6 @@
    ]
   },
   {
-   "key": "f2d9cee1677faf00",
-   "title": "Product Engineer",
-   "company": "Inato",
-   "url": "https://www.arbeitnow.fr/jobs/companies/inato/remote-product-engineer-335504",
-   "location": "PARIS OFFICE or REMOTE FROM FRANCE",
-   "source": "arbeitnow",
-   "posted_at": "2026-11-27T12:40:19+00:00",
-   "first_seen_at": "2026-11-27T22:00:08.694247+00:00",
-   "score": 34,
-   "category": "Other",
-   "remote": "Remote",
-   "shift": "",
-   "healthcare": true,
-   "salary": "",
-   "why": [
-    "Skills (1): entra",
-    "Healthcare signals: healthcare, ehr, clinical, patient",
-    "Remote"
-   ]
-  },
-  {
    "key": "32bbad04f5c684f5",
    "title": "Stellvertretende \u00c4rztliche Leitung der Ovivamed Clinic",
    "company": "Oviva",
@@ -7481,11 +7547,11 @@
    ]
   },
   {
-   "key": "greenhouse:databricks:4513122002",
+   "key": "greenhouse:databricks:6544325002",
    "title": "Senior Software Engineer - Distributed Data Systems",
    "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=4513122002",
-   "location": "San Francisco, California",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544325002",
+   "location": "Mountain View, California",
    "source": "greenhouse",
    "posted_at": "2026-11-19T21:47:39+00:00",
    "first_seen_at": "2026-08-21T17:47:42.253585+00:00",
@@ -7503,11 +7569,11 @@
    ]
   },
   {
-   "key": "greenhouse:databricks:6544325002",
+   "key": "greenhouse:databricks:4513122002",
    "title": "Senior Software Engineer - Distributed Data Systems",
    "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6544325002",
-   "location": "Mountain View, California",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=4513122002",
+   "location": "San Francisco, California",
    "source": "greenhouse",
    "posted_at": "2026-11-19T21:47:39+00:00",
    "first_seen_at": "2026-08-21T17:47:42.253585+00:00",
@@ -7956,11 +8022,11 @@
    ]
   },
   {
-   "key": "greenhouse:databricks:8720254002",
+   "key": "greenhouse:databricks:8720251002",
    "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
    "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720254002",
-   "location": "Milan, Italy",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720251002",
+   "location": "Paris, France",
    "source": "greenhouse",
    "posted_at": "2026-11-19T21:47:39+00:00",
    "first_seen_at": "2026-08-21T17:47:42.253585+00:00",
@@ -7978,11 +8044,33 @@
    ]
   },
   {
-   "key": "greenhouse:databricks:8704938002",
+   "key": "greenhouse:databricks:8720253002",
    "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
    "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8704938002",
-   "location": "London, United Kingdom",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720253002",
+   "location": "Berlin, Germany; Munich, Germany",
+   "source": "greenhouse",
+   "posted_at": "2026-11-19T21:47:39+00:00",
+   "first_seen_at": "2026-08-21T17:47:42.253585+00:00",
+   "score": 31,
+   "category": "Cloud",
+   "remote": "Onsite",
+   "shift": "",
+   "healthcare": false,
+   "salary": "",
+   "why": [
+    "Title match: solutions architect",
+    "Skills (4): azure, escalation, aws, gcp",
+    "Onsite outside SoCal",
+    "Senior level"
+   ]
+  },
+  {
+   "key": "greenhouse:databricks:8720254002",
+   "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
+   "company": "Databricks",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720254002",
+   "location": "Milan, Italy",
    "source": "greenhouse",
    "posted_at": "2026-11-19T21:47:39+00:00",
    "first_seen_at": "2026-08-21T17:47:42.253585+00:00",
@@ -8022,33 +8110,11 @@
    ]
   },
   {
-   "key": "greenhouse:databricks:8720251002",
+   "key": "greenhouse:databricks:8704938002",
    "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
    "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720251002",
-   "location": "Paris, France",
-   "source": "greenhouse",
-   "posted_at": "2026-11-19T21:47:39+00:00",
-   "first_seen_at": "2026-08-21T17:47:42.253585+00:00",
-   "score": 31,
-   "category": "Cloud",
-   "remote": "Onsite",
-   "shift": "",
-   "healthcare": false,
-   "salary": "",
-   "why": [
-    "Title match: solutions architect",
-    "Skills (4): azure, escalation, aws, gcp",
-    "Onsite outside SoCal",
-    "Senior level"
-   ]
-  },
-  {
-   "key": "greenhouse:databricks:8720253002",
-   "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
-   "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720253002",
-   "location": "Berlin, Germany; Munich, Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8704938002",
+   "location": "London, United Kingdom",
    "source": "greenhouse",
    "posted_at": "2026-11-19T21:47:39+00:00",
    "first_seen_at": "2026-08-21T17:47:42.253585+00:00",
@@ -8372,28 +8438,6 @@
     "Onsite outside SoCal",
     "Senior level",
     "Salary $230,000 - $275,000"
-   ]
-  },
-  {
-   "key": "b9ded010595fef2b",
-   "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
-   "company": "databricks",
-   "url": "https://www.arbeitnow.com/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-berlin-munich-447929",
-   "location": "Berlin; Munich",
-   "source": "arbeitnow",
-   "posted_at": "2026-11-27T15:55:24+00:00",
-   "first_seen_at": "2026-11-27T22:00:08.694247+00:00",
-   "score": 31,
-   "category": "Cloud",
-   "remote": "Onsite",
-   "shift": "",
-   "healthcare": false,
-   "salary": "",
-   "why": [
-    "Title match: solutions architect",
-    "Skills (4): azure, escalation, aws, gcp",
-    "Onsite outside SoCal",
-    "Senior level"
    ]
   },
   {
@@ -8928,50 +8972,6 @@
    ]
   },
   {
-   "key": "44dc3bb459fef251",
-   "title": "Senior Applikations-Entwickler (m/w/d) - SAP Basis, HANA & Avantra (Ref.Nr.: 48422)",
-   "company": "Wavestone Germany AG",
-   "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-applikations-entwickler-sap-basis-hana-avantra-refnr-48422-zurich-246823",
-   "location": "Z\u00fcrich",
-   "source": "arbeitnow",
-   "posted_at": "2026-11-26T19:00:46+00:00",
-   "first_seen_at": "2026-11-27T02:53:01.489635+00:00",
-   "score": 30,
-   "category": "Other",
-   "remote": "Remote",
-   "shift": "",
-   "healthcare": false,
-   "salary": "",
-   "why": [
-    "Skills (2): linux, nist",
-    "Healthcare signals: ehr",
-    "Remote",
-    "Senior level"
-   ]
-  },
-  {
-   "key": "055d77195978c2a3",
-   "title": "Senior Consultant SAP Customer Engagement / CRM Utilities (m/w/d)",
-   "company": "Natuvion GmbH",
-   "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-consultant-sap-customer-engagement-crm-utilities-berlin-492857",
-   "location": "Remote job",
-   "source": "arbeitnow",
-   "posted_at": "2026-11-27T15:31:20+00:00",
-   "first_seen_at": "2026-11-27T22:00:08.694247+00:00",
-   "score": 30,
-   "category": "Other",
-   "remote": "Remote",
-   "shift": "",
-   "healthcare": false,
-   "salary": "",
-   "why": [
-    "Skills (2): entra, troubleshooting",
-    "Healthcare signals: ehr",
-    "Remote",
-    "Senior level"
-   ]
-  },
-  {
    "key": "greenhouse:datadog:8096181",
    "title": "Technical Support Engineer 2, Premier - Sao Paulo",
    "company": "Datadog",
@@ -9015,11 +9015,11 @@
    ]
   },
   {
-   "key": "greenhouse:databricks:8585164002",
+   "key": "greenhouse:databricks:8593505002",
    "title": "Specialist Solutions Architect - AI/ML",
    "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
-   "location": "Bengaluru, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
+   "location": "Mumbai, India",
    "source": "greenhouse",
    "posted_at": "2026-11-19T21:47:39+00:00",
    "first_seen_at": "2026-09-01T05:14:25.796021+00:00",
@@ -9036,11 +9036,11 @@
    ]
   },
   {
-   "key": "greenhouse:databricks:8593505002",
+   "key": "greenhouse:databricks:8585164002",
    "title": "Specialist Solutions Architect - AI/ML",
    "company": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
-   "location": "Mumbai, India",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
+   "location": "Bengaluru, India",
    "source": "greenhouse",
    "posted_at": "2026-11-19T21:47:39+00:00",
    "first_seen_at": "2026-09-01T05:14:25.796021+00:00",
@@ -9996,28 +9996,6 @@
    ]
   },
   {
-   "key": "f033f17beeff6fe6",
-   "title": "Manager, Delivery Solutions Architects",
-   "company": "databricks",
-   "url": "https://www.arbeitnow.com/jobs/companies/databricks/manager-delivery-solutions-architects-munich-11883",
-   "location": "Munich",
-   "source": "arbeitnow",
-   "posted_at": "2026-11-27T15:55:24+00:00",
-   "first_seen_at": "2026-11-27T22:00:08.694247+00:00",
-   "score": 27,
-   "category": "Cloud",
-   "remote": "Hybrid",
-   "shift": "",
-   "healthcare": false,
-   "salary": "",
-   "why": [
-    "Title match: solutions architect",
-    "Skills (3): entra, escalation, identity",
-    "Onsite outside SoCal",
-    "Senior level"
-   ]
-  },
-  {
    "key": "a6d28d4721d78d5d",
    "title": "Senior Linux / HPC Infrastructure Engineer (SRE)",
    "company": "MARGO",
@@ -10662,28 +10640,6 @@
    ]
   },
   {
-   "key": "c44811374e6c3eb1",
-   "title": "Senior Applikations-Entwickler (m/w/d) - Java/Angular, Anlagen & Vorsorge (Ref.Nr.: 48418)",
-   "company": "Wavestone Germany AG",
-   "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-applikations-entwickler-java-angular-anlagen-vorsorge-refnr-48418-zurich-135261",
-   "location": "Z\u00fcrich",
-   "source": "arbeitnow",
-   "posted_at": "2026-11-26T17:31:02+00:00",
-   "first_seen_at": "2026-11-26T19:39:21.017879+00:00",
-   "score": 26,
-   "category": "Other",
-   "remote": "Remote",
-   "shift": "",
-   "healthcare": false,
-   "salary": "",
-   "why": [
-    "Skills (1): azure",
-    "Healthcare signals: ehr",
-    "Remote",
-    "Senior level"
-   ]
-  },
-  {
    "key": "36f0949a8fcccd77",
    "title": "Team Lead Customer Support (f/m/d)",
    "company": "plancraft",
@@ -10701,6 +10657,28 @@
    "why": [
     "Skills (1): sso",
     "Healthcare signals: ehr",
+    "Remote",
+    "Senior level"
+   ]
+  },
+  {
+   "key": "1227bb0e367d4234",
+   "title": "Sr Regional Sales Manager, Public Sector (EU)",
+   "company": "Minio",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/minio/remote-sr-regional-sales-manager-public-sector-eu-425971",
+   "location": "Remote",
+   "source": "arbeitnow",
+   "posted_at": "2026-11-28T12:55:23+00:00",
+   "first_seen_at": "2026-11-28T20:57:49.473964+00:00",
+   "score": 26,
+   "category": "Other",
+   "remote": "Remote",
+   "shift": "",
+   "healthcare": false,
+   "salary": "",
+   "why": [
+    "Skills (1): nist",
+    "Healthcare signals: healthcare",
     "Remote",
     "Senior level"
    ]
